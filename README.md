@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ciao! 👋 Sono Francesco Ciucci
 
-<!--
-**Ciucci01/Ciucci01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Software Engineer | Ingegnere Informatico**
 
-Here are some ideas to get you started:
+Sviluppatore con 5 anni di esperienza, di cui 3 come Team Leader. Ho un approccio pragmatico e analitico allo sviluppo: *"Trovare il problema è già la metà della soluzione"*. Mi occupo principalmente di architetture web scalabili, integrazioni AI e gestione di infrastrutture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Il mio Tech Stack
+* **Frontend:** React, Next.js, Angular, TypeScript, SCSS
+* **Backend:** Node.js, FastAPI (Python), Java
+* **Database:** PostgreSQL, MongoDB, Redis
+* **DevOps & Tools:** Docker, Linux, Git, GitHub Actions
+
+### 🔭 Cosa bolle in pentola?
+Attualmente sto lavorando all'integrazione di LLM e pipeline Agentic AI (con Nvidia Triton) all'interno di interfacce web performanti (Next.js).
+
+### 📫 Come contattarmi:
+* [Il mio profilo LinkedIn](https://www.linkedin.com/in/francesco-ciucci-0929521b1/)
+* Email: ciucci.francesco01@gmail.com
