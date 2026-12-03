@@ -1,18 +1,26 @@
-# Ciao! 👋 Sono Francesco Ciucci
+# Hi, I'm Francesco Ciucci
 
-**Full-Stack Software Engineer | Ingegnere Informatico**
+Full-Stack Software Engineer at Eagleprojects, Perugia. Six years of experience, three of them leading a team of six. I build web interfaces with React, Next.js and Angular on Node.js and Java backends. Understanding the problem is half the solution.
 
-Sviluppatore con 5 anni di esperienza, di cui 3 come Team Leader. Ho un approccio pragmatico e analitico allo sviluppo: *"Trovare il problema è già la metà della soluzione"*. Mi occupo principalmente di architetture web scalabili, integrazioni AI e gestione di infrastrutture.
+I earned my Bachelor's in Computer Engineering at the University of Perugia while working, and I'm now doing a part-time Master's in Computer and Robotics Engineering (Data Science).
 
-### 🛠️ Il mio Tech Stack
-* **Frontend:** React, Next.js, Angular, TypeScript, SCSS
-* **Backend:** Node.js, FastAPI (Python), Java
-* **Database:** PostgreSQL, MongoDB, Redis
-* **DevOps & Tools:** Docker, Linux, Git, GitHub Actions
+## Stack
 
-### 🔭 Cosa bolle in pentola?
-Attualmente sto lavorando all'integrazione di LLM e pipeline Agentic AI (con Nvidia Triton) all'interno di interfacce web performanti (Next.js).
+- **Frontend:** TypeScript, React, Next.js, Angular, SCSS
+- **Backend:** Node.js, Java
+- **Data:** PostgreSQL, MongoDB, Redis, S3
+- **Tools:** Docker, Linux, Git, Jira
 
-### 📫 Come contattarmi:
-* [Il mio profilo LinkedIn](https://www.linkedin.com/in/francesco-ciucci-0929521b1/)
-* Email: ciucci.francesco01@gmail.com
+## Side projects
+
+- **[Car Lyrics](https://github.com/Ciucci01/car-lyrics):** Android app in Flutter that shows synced Spotify lyrics full screen, readable while driving.
+- **FluentKit** (private, in progress): self-hosted English conversation coach for a mini-PC with 16 GB of RAM. Next.js and PostgreSQL, with a Python voice agent over WebRTC (LiveKit).
+- **Scholia** (in design): local-first knowledge base for AI agents, in Rust and Flutter.
+
+At home I run a small homelab with self-hosted services.
+
+## Contact
+
+- Website: [ciuccihub.com](https://ciuccihub.com)
+- [LinkedIn](https://www.linkedin.com/in/francesco-ciucci-0929521b1/)
+- Email: ciucci.francesco01@gmail.com
