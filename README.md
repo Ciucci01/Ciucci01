@@ -1,6 +1,6 @@
 # Hi, I'm Francesco Ciucci
 
-Full-Stack Software Engineer at Eagleprojects, Perugia. Six years of experience, three of them leading a team of six. I build web interfaces with React, Next.js and Angular on Node.js and Java backends. Understanding the problem is half the solution.
+Full-Stack Software Engineer, currently Senior Frontend Developer at Eagleprojects in Perugia. Six years of experience, including leading a team of six. I build web interfaces with React, Next.js and Angular on Node.js and Java backends. Understanding the problem is half the solution.
 
 I earned my Bachelor's in Computer Engineering at the University of Perugia while working, and I'm now doing a part-time Master's in Computer and Robotics Engineering (Data Science).
 
@@ -13,7 +13,7 @@ I earned my Bachelor's in Computer Engineering at the University of Perugia whil
 
 ## Side projects
 
-- **[Car Lyrics](https://github.com/Ciucci01/car-lyrics):** Android app in Flutter that shows synced Spotify lyrics full screen, readable while driving.
+- **[Car Lyrics](https://github.com/Ciucci01/car-lyrics):** Android app in Flutter that shows synced Spotify lyrics full screen, for singing along in the car.
 - **FluentKit** (private, in progress): self-hosted English conversation coach for a mini-PC with 16 GB of RAM. Next.js and PostgreSQL, with a Python voice agent over WebRTC (LiveKit).
 - **Scholia** (in design): local-first knowledge base for AI agents, in Rust and Flutter.
 
